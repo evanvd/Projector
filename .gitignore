@@ -47,7 +47,8 @@ $RECYCLE.BIN/
 .idea/
 *.swp
 *.swo
-
+/steam_machine_itx
+/mini_itx_case
 /mini_dtx_case
 /.agents
 GEMINI.md
